@@ -6,5 +6,9 @@ Procedendo ricorsivamente si opera sullo schema scheletro e si procede a:
 * minimizzare lo schema tagliando le ridondanze
 (Non vengono presentati ne usati sottoschemi in quanto il progetto è piuttosto semplice).
 
-Viene quindi riportato lo schema raffinato e completi di attributi.
+Viene quindi riportato lo schema raffinato e completo di attributi.
 
+
+Note:
+* La partecipazione di hobbista in Gara e Torneo è ridondante dato che i modellini (che partecipano a Gara) conducono in modo univoco ad un hobbista.
+* Viene subito risolta la relazione n,n tra Gara e Modellino
