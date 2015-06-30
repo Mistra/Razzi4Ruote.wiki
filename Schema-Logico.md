@@ -6,5 +6,6 @@ A partire dall'ultima raffinazione dello schema verrà di seguito riportato il t
 * gara (<u>id</u>, data, id torneo [fk], codice dipendente [fk], id circuito [fk])
 * dipendente (<u>codice fiscale</u>, nome, cognome)
 * circuito (<u>id</u>, città, indirizzo, numero civico, lunghezza)
+* torneo (<ul>id</u>, vincitore, anno)
 
 Nota: si indica con [fk] il vincolo di integrità referenziale (riferito all' entità vicina, non esprimibile graficamente su questo supporto)
