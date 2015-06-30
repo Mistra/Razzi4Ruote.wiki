@@ -11,4 +11,4 @@ Viene quindi riportato lo schema raffinato e completo di attributi.
 
 Note:
 * La partecipazione di hobbista in Gara e Torneo è ridondante dato che i modellini (che partecipano a Gara) conducono in modo univoco ad un hobbista.
-* Viene subito risolta la relazione n,n tra Gara e Modellino. Si sceglie di inserire l'entità Graduatoria frapposta che contiene (oltre a id modellini e gare) la posizione e l'eventuale infrazione commessa.
+* Viene subito risolta la relazione n,n tra Gara e Modellino. Si sceglie di inserire l'entità Partecipazione frapposta che contiene (oltre a id modellini e gare) la posizione e l'eventuale infrazione commessa.
