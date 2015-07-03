@@ -1,6 +1,6 @@
 Si realizza il sistema di gestione automatica tramite DBMS della ditta "Razzi a Quattro Ruote" che promuove e gestisce un sistema di tornei hobbistici per modellini radiocomandati.
 
-* Ogni anno la ditta propone dei tornei, alla cui scadenza, viene proclamato un vincitore basato sulla graduatoria delle vittorie. Ogni persona che desideri partecipare può iscriversi a 1 torneo includendo fino a un massimo di 3 modellini di sua proprietà. E' inoltre possibile iscrivere solo 20 persone ad un torneo.
+* Ogni anno la ditta propone dei tornei, alla cui scadenza, viene proclamato un vincitore basato sulla graduatoria delle vittorie. Ogni persona che desideri partecipare può iscriversi a 1 torneo includendo alcuni modellini di sua proprietà.
 
 * I modellini radiocomandati sono contrassegnati da una targhetta univoca e dal proprietario che li detiene.
 
