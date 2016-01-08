@@ -1,4 +1,4 @@
-Si realizza il sistema di gestione automatica tramite DBMS della ditta "Razzi a Quattro Ruote" che promuove e gestisce un sistema di tornei hobbistici per modellini radiocomandati.
+Si realizzi il sistema di gestione automatica tramite DBMS della ditta "Razzi a Quattro Ruote" che promuove e gestisce un sistema di tornei hobbistici per modellini radiocomandati.
 
 * Ogni anno la ditta propone dei tornei, alla cui scadenza, viene proclamato un vincitore basato sulla graduatoria delle vittorie. Ogni persona che desideri partecipare può iscriversi a 1 torneo includendo alcuni modellini di sua proprietà.
 
